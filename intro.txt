@@ -1,0 +1,8 @@
+python -released in 1991 by guido van rossoum
+features:
+-->simple syntax(high level language)
+-->interpreted(executes line by line)
+-->dynamically typed
+-->oop
+-->large libraries(modules,packages)
+-->extensible
